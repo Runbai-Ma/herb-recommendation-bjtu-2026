@@ -281,8 +281,8 @@ if __name__ == '__main__':
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'result_final')
     parser.add_argument('--device', choices=['cpu', 'cuda'], default='cpu')
     parser.add_argument('--members', type=str,
-                        default='2026:5e-4:0.1,7:5e-4:0.1,42:5e-4:0.1,123:5e-4:0.1,777:5e-4:0.1,'
-                                '314:5e-4:0.2,159:5e-4:0.2,265:5e-4:0.2,358:1e-3:0.1,979:1e-3:0.1',
+                        default='20001:5e-4:0.1,20002:5e-4:0.1,20003:5e-4:0.1,20004:5e-4:0.1,20005:5e-4:0.1,'
+                                '20006:5e-4:0.2,20007:5e-4:0.2,20008:5e-4:0.2,20009:1e-3:0.1,20010:1e-3:0.1',
                         help='逗号分隔的集成成员，格式 seed:lr:dropout')
     parser.add_argument('--epochs', type=int, default=15)
     parser.add_argument('--dim', type=int, default=64)
